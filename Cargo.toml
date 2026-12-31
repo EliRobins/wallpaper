@@ -5,6 +5,4 @@ edition = "2024"
 
 [dependencies]
 image = "0.25.10"
-# TODO: switch back to git once things change less often
-# wayland_client = { git = "https://github.com/EliRobins/rust-wayland-client-lib" }
-wayland_client = { path = "/home/eli/coding/rust/projects/libs/wayland_client" }
+wayland_client = { git = "https://github.com/EliRobins/rust-wayland-client-lib" }
