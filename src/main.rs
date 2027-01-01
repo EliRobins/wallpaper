@@ -60,11 +60,8 @@ fn main() -> ExitCode {
 
     let mut client_state = ClientState::new(&mut state, &config, render_pixels);
 
-    while client_state.display_dispatch() {
-        if client_state.should_close() {
-            break;
-        }
-    }
+    // Wait until the client is supposed to close
+    while !client_state.should_close() {}
 
     // Exit sucessfully
     ExitCode::from(0)
